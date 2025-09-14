@@ -1,0 +1,125 @@
+.hospital-section {
+  position: relative;
+  padding: 5rem 2rem;
+  background-color: #0f172a;
+  color: white;
+  overflow: hidden;
+}
+
+.hospital-wrapper {
+  display: flex;
+  flex-direction: row;
+  gap: 3rem;
+  align-items: center;
+  justify-content: center;
+  max-width: 1200px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 1;
+}
+
+.hospital-image {
+  width: 320px;
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 0 20px rgba(251, 191, 36, 0.4); /* Amber glow for urgency */
+  flex-shrink: 0;
+}
+
+.hospital-content {
+  max-width: 600px;
+}
+
+.hospital-title {
+  font-size: 2.5rem;
+  color: #fbbf24; /* Tailwind amber-400 */
+  margin-bottom: 1rem;
+}
+
+.hospital-description {
+  font-size: 1.1rem;
+  color: #cbd5e1;
+  margin-bottom: 1rem;
+  line-height: 1.6;
+}
+
+.hospital-list {
+  list-style: disc;
+  padding-left: 1.5rem;
+  margin-bottom: 2rem;
+  color: #cbd5e1;
+}
+
+.hospital-buttons {
+  display: flex;
+  gap: 1rem;
+}
+
+.btn-primary,
+.btn-secondary {
+  padding: 0.8rem 1.5rem;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: transform 0.3s ease;
+}
+
+.btn-primary {
+  background-color: #fbbf24;
+  color: white;
+}
+
+.btn-secondary {
+  background-color: #1e293b;
+  color: #cbd5e1;
+}
+
+.btn-primary:hover,
+.btn-secondary:hover {
+  transform: scale(1.05);
+}
+
+.hospital-image:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 30px rgba(251, 191, 36, 0.6);
+  transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+/* 📱 Mobile Adaptation */
+@media (max-width: 768px) {
+  .hospital-wrapper {
+    flex-direction: column;
+    text-align: center;
+    gap: 2rem;
+  }
+
+  .hospital-image {
+    width: 80%;
+    margin: 0 auto;
+  }
+
+  .hospital-content {
+    max-width: 100%;
+    padding: 0 1rem;
+  }
+
+  .hospital-title {
+    font-size: 2rem;
+  }
+
+  .hospital-description,
+  .hospital-list {
+    font-size: 1rem;
+  }
+
+  .hospital-buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .btn-primary,
+  .btn-secondary {
+    width: 80%;
+    text-align: center;
+  }
+}
